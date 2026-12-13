@@ -60,10 +60,21 @@
             </div>
 
             <!-- In-page section links -->
-            <nav class="hidden lg:flex items-center gap-4">
-                <a href="#intro-header" class="text-slate-600 hover:text-emerald-600 font-semibold text-xs">Overview</a>
-                <a href="#study-tabs" class="text-slate-600 hover:text-emerald-600 font-semibold text-xs">Study Hub</a>
-                <a href="#quiz-section" class="text-slate-600 hover:text-emerald-600 font-semibold text-xs">Self-Quiz</a>
+            <div class="flex items-center gap-4">
+                <nav class="hidden lg:flex items-center gap-4">
+                    <a href="#intro-header" class="text-slate-600 hover:text-emerald-600 font-semibold text-xs">Overview</a>
+                    <a href="#study-tabs" class="text-slate-600 hover:text-emerald-600 font-semibold text-xs">Study Hub</a>
+                    <a href="#quiz-section" class="text-slate-600 hover:text-emerald-600 font-semibold text-xs">Self-Quiz</a>
+                </nav>
+                <button type="button" data-cs-search-trigger
+                    class="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg border border-slate-200 bg-white/80 text-slate-600 hover:text-emerald-700 hover:border-emerald-300 text-xs font-semibold transition-colors shadow-sm"
+                    aria-label="Search CS Hub">
+                    <svg class="w-3.5 h-3.5 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-4.35-4.35m1.85-5.15a7 7 0 11-14 0 7 7 0 0114 0z" />
+                    </svg>
+                    <span>Search</span>
+                    <kbd class="hidden sm:inline-block px-1.5 py-0.5 text-[10px] font-mono font-semibold text-slate-500 bg-slate-100 border border-slate-200 rounded">Ctrl+K</kbd>
+                </button>
             </div>
         </div>
     </header>
@@ -763,6 +774,7 @@
             });
         }
     </script>
+    <script src="/assets/search.js" defer></script>
 </body>
 
 </html>
